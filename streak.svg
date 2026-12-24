@@ -14,7 +14,7 @@
 
   <!-- Left: Total Contributions -->
   <g transform="translate(82.5, 0)">
-    <text x="0" y="79" text-anchor="middle" class="num">105</text>
+    <text x="0" y="79" text-anchor="middle" class="num">110</text>
     <text x="0" y="121" text-anchor="middle" class="label">Total Contributions</text>
     <text x="0" y="153" text-anchor="middle" class="date">Jul 3, 2025 - Present</text>
   </g>
