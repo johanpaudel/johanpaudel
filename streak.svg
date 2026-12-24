@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Streak">
+  <style>
+    .num { font: 700 28px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #f8fafc; }
+    .label { font: 400 14px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #cbd5e1; }
+    .curr-label { font: 700 14px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #14b8a6; }
+    .date { font: 400 12px 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, sans-serif; fill: #94a3b8; }
+  </style>
+
+  <rect width="495" height="195" rx="4.5" fill="#0d1117"/>
+
+  <!-- Dividers -->
+  <line x1="165" y1="28" x2="165" y2="170" stroke="#e4e2e2" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="330" y1="28" x2="330" y2="170" stroke="#e4e2e2" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <g transform="translate(82.5, 0)">
+    <text x="0" y="79" text-anchor="middle" class="num">105</text>
+    <text x="0" y="121" text-anchor="middle" class="label">Total Contributions</text>
+    <text x="0" y="153" text-anchor="middle" class="date">Jul 3, 2025 - Present</text>
+  </g>
+
+  <!-- Center: Current Streak -->
+  <g transform="translate(247.5, 0)">
+    <circle cx="0" cy="71" r="40" stroke="#14b8a6" stroke-width="5" fill="none"/>
+    <circle cx="0" cy="31" r="12" fill="#0d1117"/>
+    <!-- Flame Icon -->
+    <g transform="translate(-9.5, 19.5) scale(0.95)">
+      <path fill="#38bdf8" d="M10 0C10 0 13.5 3.6 13.5 7.2C13.5 8.6 12.8 9.8 11.7 10.5C12.4 9.5 12.3 8.1 11.5 7.1C11.5 7.1 11.1 9.6 9.3 10.6C7.7 11.5 6.8 13 6.8 14.7C6.8 16.9 8.2 18.7 10.1 19.4C6.4 18.9 3.5 15.7 3.5 11.8C3.5 6.6 8.8 3.6 10 0ZM12.8 19.4C14.3 18.6 15.3 17 15.3 15.2C15.3 12.7 13.5 10.9 13.5 10.9C13.5 10.9 16.5 12.1 16.5 15.5C16.5 17.4 15 19 12.8 19.4Z"/>
+    </g>
+    <text x="0" y="72" text-anchor="middle" dominant-baseline="central" class="num">1</text>
+    <text x="0" y="136" text-anchor="middle" class="curr-label">Current Streak</text>
+    <text x="0" y="158" text-anchor="middle" class="date">Dec 24</text>
+  </g>
+
+  <!-- Right: Longest Streak -->
+  <g transform="translate(412.5, 0)">
+    <text x="0" y="79" text-anchor="middle" class="num">8</text>
+    <text x="0" y="121" text-anchor="middle" class="label">Longest Streak</text>
+    <text x="0" y="153" text-anchor="middle" class="date">Oct 29 - Nov 5</text>
+  </g>
+</svg>
