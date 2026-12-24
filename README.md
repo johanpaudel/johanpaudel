@@ -33,7 +33,7 @@ I'm a Computer Science student at Tribhuvan University based in Pokhara, Nepal, 
 ### GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=johanpaudel&show_icons=true&hide_border=true&bg_color=00000000&title_color=14b8a6&icon_color=38bdf8&text_color=94a3b8" height="165" alt="Johan's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=johanpaudel&count_private=true&show_icons=true&hide_border=true&bg_color=00000000&title_color=14b8a6&icon_color=38bdf8&text_color=94a3b8" height="165" alt="Johan's GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanpaudel&layout=compact&hide_border=true&bg_color=00000000&title_color=14b8a6&text_color=94a3b8" height="165" alt="Top Languages" />
 </p>
 
