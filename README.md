@@ -19,6 +19,18 @@ I'm a Computer Science student at Tribhuvan University based in Pokhara, Nepal, 
 
 ---
 
+### Featured Project
+
+**[Ballondor Race](https://ballondor-race.me/)** — a football player ranking website with match-by-match points, competition filters, player comparisons and performance analysis.
+
+Built with JavaScript, Node.js and SQLite, with automated publishing through GitHub Actions and Cloudflare Pages.
+
+[Visit the website](https://ballondor-race.me/) · [Project showcase and screenshots](https://github.com/johanpaudel/ballondor-race-showcase)
+
+The application source is private; the public showcase explains the product and architecture.
+
+---
+
 ### Tech Stack
 
 | Domain | Stack |
