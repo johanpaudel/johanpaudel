@@ -14,7 +14,7 @@
 
   <!-- Left: Total Contributions -->
   <g transform="translate(82.5, 0)">
-    <text x="0" y="79" text-anchor="middle" class="num">221</text>
+    <text x="0" y="79" text-anchor="middle" class="num">296</text>
     <text x="0" y="121" text-anchor="middle" class="label">Total Contributions</text>
     <text x="0" y="153" text-anchor="middle" class="date">Jul 3, 2025 - Present</text>
   </g>
@@ -29,13 +29,13 @@
     </g>
     <text x="0" y="72" text-anchor="middle" dominant-baseline="central" class="num">8</text>
     <text x="0" y="136" text-anchor="middle" class="curr-label">Current Streak</text>
-    <text x="0" y="158" text-anchor="middle" class="date">Dec 24 - Dec 31</text>
+    <text x="0" y="158" text-anchor="middle" class="date">Dec 24, 2026 - Dec 31, 2026</text>
   </g>
 
   <!-- Right: Longest Streak -->
   <g transform="translate(412.5, 0)">
     <text x="0" y="79" text-anchor="middle" class="num">8</text>
     <text x="0" y="121" text-anchor="middle" class="label">Longest Streak</text>
-    <text x="0" y="153" text-anchor="middle" class="date">Oct 29 - Nov 5</text>
+    <text x="0" y="153" text-anchor="middle" class="date">Oct 29, 2026 - Nov 5, 2026</text>
   </g>
 </svg>
